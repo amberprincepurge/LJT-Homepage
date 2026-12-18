@@ -32,6 +32,11 @@ author:
   bitbucket:
   codepen:
   dribbble:
+  github: "Vicent0205"
+  kaggle:
+  stackoverflow:
+  artstation:
+  bluesky:
   facebook:
   flickr:
   foursquare:
@@ -78,11 +83,10 @@ atom_feed:
   hide: false
   path:
 
-seo:
-  google_site_verification:
-  bing_site_verification:
-  alexa_site_verification:
-  yandex_site_verification:
+google_site_verification:
+bing_site_verification:
+alexa_site_verification:
+yandex_site_verification:
 
 twitter:
   username: "junteng88716710"
