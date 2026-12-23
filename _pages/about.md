@@ -8,6 +8,8 @@ redirect_from:
   - /about.html
 ---
 
+{% include base_path %}
+
 ## Personal Details
 
 Hi, I am **Junteng Liu**. I am a Ph.D. candidate in Computer Science at the **Hong Kong University of Science and Technology (HKUST)** and a member of the **HKUST NLP Group**, where I am supervised by **Prof. Junxian He**. I graduated from **Shanghai Jiao Tong University (SJTU)** with a B.Eng. in June 2024. My research focuses on **natural language processing** and **machine learning**.
